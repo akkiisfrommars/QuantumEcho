@@ -1,0 +1,15 @@
+import os
+
+PORT = int(os.environ.get('PORT', 8080))
+MAX_PLAYERS = 4
+GAME_TICK_RATE = 60  # Ticks per second
+PLAYER_SPEED = 200
+BULLET_SPEED = 600
+BULLET_DAMAGE = 10
+PLAYER_HEALTH = 100
+RESPAWN_DELAY = 3
+
+# Echo related constants
+MAX_ECHO_DURATION = 5.0  # seconds
+ECHO_RECORD_INTERVAL = 0.05  # seconds
+MAX_ECHOES_PER_PLAYER = 5
